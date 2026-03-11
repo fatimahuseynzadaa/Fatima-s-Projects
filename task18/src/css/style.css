@@ -1,0 +1,130 @@
+.peeling {
+ width:520px;
+ height: 300px;
+ background-color: rgb(245, 244, 250);
+ position: relative;
+ border:0.2px solid gray;
+
+position: absolute;
+left:250px;
+top:450px;
+}
+
+
+.peeling img{
+    width: 100px;
+    height: 100px;
+    position: absolute;
+    top:20px;
+    left:40px;
+}
+.yuz {
+    position: absolute;
+    left:150px;
+    top:20px;
+}
+.trio{
+    position: absolute;
+    left:250px;
+display: flex;
+gap:12px;
+top:50px;
+border:0.2px solid gray;
+border-radius: 10px;
+height:20px;
+width:50px;
+position: relative;
+}
+
+.trio p{
+    color: orange;
+   display: inline-block;
+   
+    
+   
+}
+.endirim{
+    position: absolute;
+    top:25px;
+    left:370px;
+}
+.endirim p{
+    color:rgb(123, 9, 9);
+  margin: 2px 0;   
+  line-height: 1.2
+}
+.first{
+    display: flex;
+    gap:170px;
+}
+.second{
+    display: flex;
+    gap:150px;
+}
+.third{
+     display: flex;
+    gap:170px;
+}
+.single{
+    width: 350px;
+  background-color: rgb(245, 244, 250);
+  margin-top: 120px;
+   border:0.2px solid gray;
+   position: absolute;
+   top:70px;
+   left:860px;
+   
+  
+ 
+   
+}
+.single button{
+    width: 300px;
+    height:30px;
+    background-color: orange;
+    color:aliceblue;
+    font-size: 15px;
+    border:0px;
+    border-radius: 5px;
+    margin-left: 20px;
+    margin-bottom: 10px;
+    
+}
+.single h4{
+    font-size:25px;
+    margin-left: 20px;
+    
+}
+.single p{
+    margin-left: 20px;
+    margin-right: 20px;
+}
+.iki{
+    width: 500px;
+    display: flex;
+    
+   
+}
+.image img{
+    width:700px;
+    height:200px;
+   
+}
+
+.image{
+    background-color: aqua;
+    height:200px;
+    margin-left: 400px;
+}
+.single{
+    margin-top: 380px;
+    
+}
+.umumi{
+ position: absolute;
+top:0px;
+ left:30px;
+ gap:80px;
+ height: 100px;
+ width:50px;
+}

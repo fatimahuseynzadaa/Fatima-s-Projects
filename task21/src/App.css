@@ -1,0 +1,130 @@
+.side-panel {
+  position: fixed;
+  top: 0;
+  right: -350px;
+  width: 300px;
+  height: 540px;
+  background: rgb(230, 112, 58);
+  color: black;
+  box-shadow: -5px 0 15px rgba(0, 0, 0, 0.2);
+  padding: 30px;
+  transition: right 0.4s ease;
+}
+.side-panel h3{
+  color: white;
+  margin-left: 110px;
+  font-size: 25px;
+  margin-top: 100px;
+}
+.side-panel input{
+  margin-left: 70px;
+  margin-top: 20px;
+  height:30px;
+  border-radius: 6px;
+}
+.side-panel button{
+  margin-left: 110px;
+  margin-top: 30px;
+  background-color: rgb(214, 104, 35);
+  color:aliceblue
+}
+.side-panel.active {
+  right: 0;
+}
+
+
+.login img{ 
+width:1500px;
+height:800px;
+position: relative;
+}
+.login1{
+    position: absolute;
+    top:100px;
+    border: 0.5px solid white;
+    width:350px;
+    height: 450px;
+    border-radius: 10px;
+ 
+   
+}
+.login1 img{
+    width:17px;
+    position: absolute;
+    left:260px;
+  margin-top: 36px;
+}
+.login2{
+    margin-top: 60px;
+    margin-left: 60px;
+}
+.login1 h2{
+    font-size: 20px;
+    color:white;
+    margin-left: 80px;
+ 
+  
+   
+}
+.login1 input{
+    width:230px;
+    height: 35px;
+    border-radius: 15px;
+    position: relative;
+    margin-top: 30px;
+}
+.checkbox1{
+    display: flex;
+    width:120px;
+ 
+}
+.checkbox1 input{
+    width:10px;
+ margin-top: 0.5px;
+}
+.checkbox{
+    width:360px;
+    display: flex;
+    margin-top: 20px;
+}
+.login2 button{
+    width:230px;
+    height: 35px;
+    border-radius: 15px;
+   
+
+
+}
+.duo{
+    display: flex;
+width: 250px;
+}
+.duo a{
+  margin-top: 18px;
+}
+.login1{
+    margin-left: 550px;
+    color: white;
+    font-size: 16px;
+}
+.password-container {
+  position: relative;
+  margin-top: 20px;
+}
+
+.password-input {
+  width: 230px;
+  height: 35px;
+  border-radius: 15px;
+  padding-right: 35px; 
+}
+
+.password-toggle {
+  position: absolute;
+  right: 25px;
+  top: 50px;
+  transform: translateY(-50%);
+  cursor: pointer;
+  font-size: 18px;
+  user-select: none;
+}
